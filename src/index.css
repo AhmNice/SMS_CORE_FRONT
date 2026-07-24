@@ -1,0 +1,96 @@
+@import "tailwindcss";
+*{
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+#nprogress .bar {
+  background: #4a1e1e !important;
+  height: 3px !important;
+}
+
+#nprogress .peg {
+  box-shadow: 0 0 10px #4a1e1e !important;
+}
+
+@theme {
+  /* Light Mode */
+  --color-background: #fff8f8;
+  --color-surface: #ffffff;
+  --color-surface-secondary: #fbecec;
+  --color-border: #e7caca;
+
+  --color-primary: #480404;
+  --color-primary-hover: #5e0808;
+  --color-primary-active: #320202;
+
+  --color-accent: #9f3a3a;
+
+  --color-text-primary: #1f0a0a;
+  --color-text-secondary: #6b4b4b;
+
+  /* Dark Mode */
+  --color-background-dark: #120707;
+  --color-surface-dark: #1c0b0b;
+  --color-surface-secondary-dark: #2a1010;
+  --color-border-dark: #4a1e1e;
+
+  --color-primary-dark: #b85a5a;
+  --color-primary-hover-dark: #d16b6b;
+  --color-primary-active-dark: #8f3f3f;
+
+  --color-accent-dark: #e08b8b;
+
+  --color-text-primary-dark: #fff5f5;
+  --color-text-secondary-dark: #d8baba;
+}
+
+.dark {
+  --color-background: #120707;
+  --color-surface: #1c0b0b;
+  --color-surface-secondary: #2a1010;
+  --color-border: #4a1e1e;
+
+  --color-primary: #b85a5a;
+  --color-primary-hover: #d16b6b;
+  --color-primary-active: #8f3f3f;
+
+  --color-accent: #e08b8b;
+
+  --color-text-primary: #fff5f5;
+  --color-text-secondary: #d8baba;
+}
+
+/* Custom scrollbar for sidebar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: var(--color-surface-secondary);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary);
+}
+
+/* Firefox */
+.custom-scrollbar {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border) var(--color-surface-secondary);
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
